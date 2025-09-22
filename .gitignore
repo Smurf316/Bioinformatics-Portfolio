@@ -205,3 +205,31 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+Ignore common operating system and IDE files
+.DS_Store
+.vscode/
+
+Ignore Python-specific files
+pycache/
+*.pyc
+
+Ignore large data files that should not be in the repository
+*.fastq
+*.fasta
+*.fna
+*.fastq.gz
+*.fa
+
+Ignore analysis output files
+*.csv
+*.tsv
+*.txt
+*.pdf
+*.png
+*.jpg
+*.svg
+
+Ignore any specific output folders
+output/
+results/
